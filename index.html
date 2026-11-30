@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amie Sujetado | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">HELLO<span>.</span></div>
+
+    <nav>
+        <a class="active" onclick="showPage('home', this)">Home</a>
+        <a onclick="showPage('about', this)">About</a>
+        <a onclick="showPage('skills', this)">Skills</a>
+        <a onclick="showPage('projects', this)">Projects</a>
+        <a onclick="showPage('contact', this)">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page active" id="home">
+        <div class="home-content">
+            <div class="small-label">
+                <span></span> MY PERSONAL PORTFOLIO
+            </div>
+
+            <h1>Hello, I'm<br>
+                <span>Amie Sujetado.</span>
+            </h1>
+
+            <h3>Information Technology Student</h3>
+
+            <p>
+                Welcome to my little corner on the web. I am a
+                second-year IT student who enjoys learning about
+                technology and creating simple projects. I am still
+                discovering my strengths and improving my skills.
+                This portfolio is a place where I can share my work
+                and show a little about myself.
+            </p>
+
+            <div class="home-buttons">
+                <a class="button" onclick="showPage('about')">
+                    About Me <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a class="text-button" onclick="showPage('projects')">
+                    View My Projects
+                </a>
+            </div>
+
+            <div class="home-note">
+                <i class="fa-regular fa-heart"></i>
+                Learning one step at a time.
+            </div>
+        </div>
+
+        <div class="photo-wrap">
+            <div class="photo-shape"></div>
+           <img src="profile.jpeg" class="photo" alt="Amie's photo">
+            <div class="photo-caption">
+                <span>01</span>
+                <div>
+                    <strong>Amie Maling Sujetado</strong>
+                    <small>BS Information Technology</small>
+                </div>
+            </div>
+            <div class="flower">✳</div>
+        </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="page" id="about">
+        <div class="section-heading">
+            <div class="small-label"><span></span> A LITTLE INTRODUCTION</div>
+            <h2>More About <span>Me.</span></h2>
+            <p>
+                Here are a few things about who I am, what I enjoy,
+                and what I hope to learn along the way.
+            </p>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-card">
+                <span class="card-number">01</span>
+                <h3>Who I Am</h3>
+                <p>
+                    Hi! I'm Amie Maling Sujetado. I am a second-year
+                    Bachelor of Science in Information Technology
+                    student at Northern Bukidnon State College.
+                    I am someone who is still learning and finding
+                    my place in the world of technology. 
+                </p>
+            </div>
+
+            <div class="about-card">
+                <span class="card-number">02</span>
+                <h3>My Interests</h3>
+                <p>
+                    I enjoy learning how websites and applications
+                    are made. I like trying new things and exploring
+                    different tools. I am interested in web design
+                    and programming. I hope to learn more as I
+                    continue my studies.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <span class="card-number">03</span>
+                <h3>My Personality</h3>
+                <p>
+                    I would describe myself as someone who is willing
+                    to learn. I know that I still make mistakes and
+                    have things to improve. Sometimes, learning new
+                    topics can be challenging. Still, I try to do my
+                    best and learn from each experience.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <span class="card-number">04</span>
+                <h3>My Goal and hobbies</h3>
+                <p>
+                    I want to become more confident in my skills.
+                    I hope to create projects that I can be proud of.
+                    I also want to learn from other people and their
+                    experiences. For now, I will keep practicing and
+                    take things one step at a time.
+                    <br>
+
+                    And my hobbies are singing, cooking and spending time
+                    with my son. Yes, I have a son, he's still 6 months old
+                    and whenever I arrived at home he always jump and wiggle his tail 
+                    happily, he's a DOG but act as a real human, crazy right?
+        
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="page" id="skills">
+        <div class="section-heading">
+            <div class="small-label"><span></span> THINGS I'M LEARNING</div>
+            <h2>My Skills & <span>Interests.</span></h2>
+            <p>
+                I am still building my skills through school activities
+                and personal practice. These are some of the tools and
+                abilities I have started learning. I do not consider
+                myself an expert yet, but I enjoy improving.
+            </p>
+        </div>
+
+        <div class="skills-layout">
+            <div class="skill-group">
+                <h3><i class="fa-solid fa-code"></i> Technical Skills</h3>
+
+                <div class="skill-item">
+                    <div><span>HTML</span><small>Web structure</small></div>
+                    <i class="fa-brands fa-html5"></i>
+                </div>
+
+                <div class="skill-item">
+                    <div><span>CSS</span><small>Web styling</small></div>
+                    <i class="fa-brands fa-css3-alt"></i>
+                </div>
+
+                <div class="skill-item">
+                    <div><span>Java</span><small>Programming basics</small></div>
+                    <i class="fa-brands fa-java"></i>
+                </div>
+
+                <div class="skill-item">
+                    <div><span>JavaScript</span><small>Basic interactivity</small></div>
+                    <i class="fa-brands fa-js"></i>
+                </div>
+            </div>
+
+            <div class="skill-group soft-skills">
+                <h3><i class="fa-regular fa-star"></i> Personal Skills</h3>
+
+                <div class="interest-card">
+                    <i class="fa-solid fa-people-group"></i>
+                    <div>
+                        <strong>Teamwork</strong>
+                        <small>Sharing ideas and working with others</small>
+                    </div>
+                </div>
+
+                <div class="interest-card">
+                    <i class="fa-regular fa-lightbulb"></i>
+                    <div>
+                        <strong>Creativity</strong>
+                        <small>Trying new ideas and designs</small>
+                    </div>
+                </div>
+
+                <div class="interest-card">
+                    <i class="fa-solid fa-puzzle-piece"></i>
+                    <div>
+                        <strong>Problem Solving</strong>
+                        <small>Finding ways to solve challenges</small>
+                    </div>
+                </div>
+
+                <div class="interest-card">
+                    <i class="fa-solid fa-book-open"></i>
+                    <div>
+                        <strong>Willingness to Learn</strong>
+                        <small>Always open to new knowledge</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="page" id="projects">
+        <div class="section-heading">
+            <div class="small-label"><span></span> MY LEARNING JOURNEY</div>
+            <h2>Things I've <span>Worked On.</span></h2>
+            <p>
+                These are some of the projects I have worked on as
+                an IT student. Each project gave me a chance to
+                practice what I learned in class. Some were made
+                individually, while others involved working with
+                a partner or classmates.
+            </p>
+        </div>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <div class="project-top">
+                    <span>01</span>
+                    <i class="fa-solid fa-cloud-sun"></i>
+                </div>
+                <small>WEB DEVELOPMENT</small>
+                <h3>Weather Forecast Website</h3>
+                <p>
+                    A website where users can search for a city and
+                    view its weather information. It also includes
+                    a five-day forecast. This project helped me
+                    practice HTML, CSS, and JavaScript. I also
+                    learned how to work with weather data.
+                </p>
+                <div class="project-tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-top">
+                    <span>02</span>
+                    <i class="fa-solid fa-calendar-check"></i>
+                </div>
+                <small>DATA STRUCTURES</small>
+                <h3>Event Registration Manager</h3>
+                <p>
+                    A Java application for managing event registration
+                    records. It uses a graphical user interface.
+                    The project helped me understand basic data
+                    structures. It also gave me more practice in
+                    writing Java programs.
+                </p>
+                <div class="project-tags">
+                    <span>Java</span><span>GUI</span><span>DSA</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-top">
+                    <span>03</span>
+                    <i class="fa-solid fa-window-maximize"></i>
+                </div>
+                <small>PERSONAL PROJECT</small>
+                <h3>Personal Portfolio</h3>
+                <p>
+                    A website that introduces me as an IT student.
+                    It includes my background, skills, and projects.
+                    I created it to practice designing a website.
+                    It also gives me a place to show my progress.
+                </p>
+                <div class="project-tags">
+                    <span>HTML</span><span>CSS</span><span>Design</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="page" id="contact">
+        <div class="contact-box">
+            <div class="contact-left">
+                <div class="small-label"><span></span> GET IN TOUCH</div>
+                <h2>Let's Say <span>Hello!</span></h2>
+
+                <p>
+                    Thank you for taking the time to visit my portfolio.
+                    I enjoy meeting people who are also interested in
+                    learning about technology. I am open to sharing
+                    ideas, learning from others, and working on
+                    projects with fellow students. Feel free to
+                    contact me through the details on this page.
+                </p>
+
+                <div class="contact-details">
+                    <div>
+                        <i class="fa-regular fa-envelope"></i>
+                        <span>
+                            <small>EMAIL</small>
+                            <strong>your-email@example.com</strong>
+                        </span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <span>
+                            <small>SCHOOL</small>
+                            <strong>Northern Bukidnon State College</strong>
+                        </span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-book"></i>
+                        <span>
+                            <small>COURSE</small>
+                            <strong>BS Information Technology</strong>
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-decoration">
+                <div class="contact-circle">
+                    <i class="fa-regular fa-paper-plane"></i>
+                </div>
+                <h3>Thank you for stopping by!</h3>
+                <p>Keep learning. Keep growing. Keep creating.</p>
+                <span class="decor-star">✳</span>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <span>© 2026 Amie Maling Sujetado</span>
+    <span>Made with care <i class="fa-solid fa-heart"></i></span>
+</footer>
+
+<script>
+function showPage(pageId, link) {
+    document.querySelectorAll(".page").forEach(page => {
+        page.classList.remove("active");
+    });
+
+    document.getElementById(pageId).classList.add("active");
+
+    document.querySelectorAll("nav a").forEach(item => {
+        item.classList.remove("active");
+    });
+
+    if (link) {
+        link.classList.add("active");
+    } else {
+        document.querySelectorAll("nav a").forEach(item => {
+            if (item.textContent.toLowerCase() === pageId) {
+                item.classList.add("active");
+            }
+        });
+    }
+}
+</script>
+<div class="dog-walk">
+    <span class="dog-facing">
+        <span class="little-dog">🐕</span>
+    </span>
+</div>
+</body>
+</html>
