@@ -20,7 +20,7 @@ body {
     overflow: hidden;
 }
 
-/* BACKGROUND DECORATION */
+
 body::before {
     content: "";
     position: fixed;
@@ -45,7 +45,7 @@ body::after {
     z-index: -1;
 }
 
-/* HEADER */
+
 header {
     height: 75px;
     padding: 0 8%;
@@ -101,7 +101,7 @@ nav a.active::after {
     width: 100%;
 }
 
-/* PAGE TRANSITION */
+
 main {
     height: calc(100vh - 105px);
     position: relative;
@@ -133,7 +133,7 @@ main {
     animation: fadeUp .7s ease both;
 }
 
-/* GENERAL TEXT */
+
 h1, h2, h3 {
     font-family: "Times New Roman MT Condensed",
                  "Arial Narrow", "Times New Roman", serif;
@@ -181,7 +181,7 @@ p {
     background: var(--matcha);
 }
 
-/* HOME */
+
 #home {
     flex-direction: row;
     align-items: center;
@@ -250,7 +250,7 @@ p {
     margin-right: 7px;
 }
 
-/* PHOTO DESIGN */
+
 .photo-wrap {
     width: 330px;
     height: 420px;
@@ -326,7 +326,7 @@ p {
     animation: rotate 12s linear infinite;
 }
 
-/* SECTION HEADINGS */
+
 .section-heading {
     max-width: 780px;
     margin: 0 auto 24px;
@@ -343,7 +343,7 @@ p {
     color: #71677e;
 }
 
-/* ABOUT CARDS */
+
 #about {
     padding-top: 15px;
     padding-bottom: 20px;
@@ -399,7 +399,7 @@ p {
     color: #71677e;
 }
 
-/* SKILLS */
+
 #skills {
     align-items: center;
 }
@@ -493,7 +493,7 @@ p {
     margin-top: 3px;
 }
 
-/* PROJECTS */
+
 #projects {
     align-items: center;
 }
@@ -578,7 +578,7 @@ p {
     font-size: 11px;
 }
 
-/* CONTACT */
+
 #contact {
     align-items: center;
 }
@@ -710,7 +710,7 @@ p {
     font-size: 35px;
 }
 
-/* FOOTER */
+
 footer {
     position: fixed;
     bottom: 12px;
@@ -726,7 +726,7 @@ footer i {
     color: var(--purple);
 }
 
-/* ANIMATIONS */
+
 @keyframes fadeUp {
     from {
         opacity: 0;
@@ -748,7 +748,7 @@ footer i {
     to { transform: rotate(360deg); }
 }
 
-/* SMALL SCREENS */
+
 @media (max-width: 700px) {
     body {
         overflow: auto;
